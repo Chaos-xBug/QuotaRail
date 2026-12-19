@@ -1,0 +1,15 @@
+.build/**
+.git/**
+.github/**
+.vscode/**
+node_modules/**
+src/**
+*.vsix
+*.log
+*.ps1
+*.cjs
+*.key
+*.pem
+.env*
+.gitignore
+PUBLISHING.md

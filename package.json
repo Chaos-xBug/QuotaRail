@@ -1,0 +1,138 @@
+{
+  "name": "quotarail",
+  "displayName": "QuotaRail",
+  "description": "在状态栏查看 EasyCLIProxyAPI 订阅剩余额度 | Local ECPA and CLIProxyAPI quota in the VS Code status bar",
+  "repository": {"type":"git","url":"https://github.com/Chaos-xBug/QuotaRail.git"},
+  "homepage": "https://github.com/Chaos-xBug/QuotaRail#readme",
+  "bugs": {"url":"https://github.com/Chaos-xBug/QuotaRail/issues"},
+  "categories": ["Other"],
+  "keywords": ["ECPA","CPA","EasyCLIProxyAPI","CLIProxyAPI","quota","Codex","status bar"],
+  "publisher": "quotarail-local",
+  "version": "0.1.6",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.100.0"
+  },
+  "extensionKind": [
+    "ui"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/extension.js",
+  "scripts": {
+    "test": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File build.ps1"
+  },
+  "contributes": {
+    "commands": [
+      {"command":"quotaRail.toggleNotes","title":"显示或隐藏 ECPA 账号备注","category":"QuotaRail"},
+      {"command":"quotaRail.chooseAccounts","title":"选择状态栏账号","category":"QuotaRail"},
+      {"command":"quotaRail.count","title":"设置显示账号数量","category":"QuotaRail"},
+      {
+        "command": "quotaRail.setKey",
+        "title": "设置或更新内核管理密钥",
+        "category": "QuotaRail"
+      },
+      {
+        "command": "quotaRail.clearKey",
+        "title": "清除内核管理密钥",
+        "category": "QuotaRail"
+      },
+      {
+        "command": "quotaRail.refresh",
+        "title": "立即刷新",
+        "category": "QuotaRail"
+      },
+      {
+        "command": "quotaRail.details",
+        "title": "查看全部账号明细",
+        "category": "QuotaRail"
+      },
+      {
+        "command": "quotaRail.menu",
+        "title": "打开额度菜单",
+        "category": "QuotaRail"
+      }
+    ],
+    "configuration": {
+      "title": "QuotaRail",
+      "properties": {
+        "quotaRail.baseUrl": {
+          "scope": "machine",
+          "type": "string",
+          "default": "http://127.0.0.1:8317",
+          "description": "仅限本机 HTTP 回环地址"
+        },
+        "quotaRail.refreshSeconds": {
+          "scope": "machine",
+          "type": "integer",
+          "default": 300,
+          "description": "刷新间隔（秒）",
+          "minimum": 60,
+          "maximum": 3600
+        },
+        "quotaRail.warning": {
+          "scope": "machine",
+          "type": "integer",
+          "default": 20,
+          "description": "低于此百分比时警告",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "quotaRail.danger": {
+          "scope": "machine",
+          "type": "integer",
+          "default": 10,
+          "description": "低于此百分比时危险",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "quotaRail.privacy": {
+          "scope": "machine",
+          "type": "boolean",
+          "default": true,
+          "description": "隐藏邮箱和文件名。备注由 showNotes 单独控制。"
+        },
+        "quotaRail.showNotes": {
+          "scope":"machine","type":"boolean","default":false,
+          "description":"在悬停表格和账号列表显示 ECPA 备注。截图前请检查备注是否包含个人信息。"
+        },
+        "quotaRail.accountCount": {
+          "scope":"machine","type":"integer","minimum":0,"default":1,
+          "description":"每个服务自动显示的账号数量，按近期调用估算。0 显示全部。"
+        },
+        "quotaRail.displayAccounts": {
+          "scope":"machine","type":"array","items":{"type":"string"},"default":[],
+          "description":"通过「选择状态栏账号」固定显示的账号编号。按服务覆盖自动数量，清空恢复自动。"
+        },
+        "quotaRail.hiddenProviders": {
+          "scope": "machine",
+          "type": "array",
+          "default": [],
+          "description": "隐藏的 provider ID",
+          "items": {
+            "type": "string"
+          }
+        },
+        "quotaRail.hiddenAccounts": {
+          "scope": "machine",
+          "type": "array",
+          "default": [],
+          "description": "隐藏的账号编号",
+          "items": {
+            "type": "string"
+          }
+        },
+        "quotaRail.pinnedAccounts": {
+          "scope": "machine",
+          "type": "array",
+          "default": [],
+          "description": "只统计指定编号，空列表表示全部",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

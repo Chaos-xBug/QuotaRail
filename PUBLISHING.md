@@ -1,5 +1,7 @@
 # 发布 QuotaRail
 
+当前发布者为 `icvuln`，完整扩展 ID 为 `icvuln.quotarail`。
+
 ## 首次发布
 
 1. 用自己的微软账号登录 [Visual Studio Marketplace 发布者管理页](https://marketplace.visualstudio.com/manage)，选择 **Create publisher**。ID 是公开、唯一且创建后无法修改的发布者标识。Name 是商店显示名称。一个发布者可以管理多个扩展。

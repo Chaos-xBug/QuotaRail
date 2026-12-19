@@ -31,6 +31,8 @@ Hover for all included accounts. These sample reset times use the local time zon
 
 Click the status bar to refresh, inspect accounts, toggle ECPA notes, select accounts, change the count, manage the key or open settings. Search for `QuotaRail` in the Command Palette. Use 清除内核管理密钥 to remove the key.
 
+**Migrating from the local preview** — The public extension ID is `icvuln.quotarail`. Disable `quotarail-local.quotarail` to avoid duplicate polling and enter the Core Management Key again in the new extension.
+
 ## Compatibility and troubleshooting
 
 | Provider | Verification |

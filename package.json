@@ -7,7 +7,7 @@
   "bugs": {"url":"https://github.com/Chaos-xBug/QuotaRail/issues"},
   "categories": ["Other"],
   "keywords": ["ECPA","CPA","EasyCLIProxyAPI","CLIProxyAPI","quota","Codex","status bar"],
-  "publisher": "quotarail-local",
+  "publisher": "icvuln",
   "version": "0.1.6",
   "license": "MIT",
   "engines": {

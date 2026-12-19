@@ -2,7 +2,7 @@
 
 [简体中文](https://github.com/Chaos-xBug/QuotaRail/blob/main/README.md) · **English**
 
-See the remaining subscription quota for accounts managed by [EasyCLIProxyAPI (ECPA)](https://github.com/router-for-me/EasyCLIProxyAPI) in the VS Code status bar. QuotaRail connects to the local [CLIProxyAPI (CPA)](https://github.com/router-for-me/CLIProxyAPI) management API. This independent community extension is [MIT licensed](https://github.com/Chaos-xBug/QuotaRail/blob/main/LICENSE). The extension UI is currently in Chinese.
+See the remaining subscription quota for accounts managed by [EasyCLIProxyAPI (ECPA)](https://github.com/router-for-me/EasyCLIProxyAPI) in the VS Code status bar. QuotaRail connects to the local [CLIProxyAPI (CPA)](https://github.com/router-for-me/CLIProxyAPI) management API. This independent community extension is [licensed under Apache 2.0](https://github.com/Chaos-xBug/QuotaRail/blob/main/LICENSE). The extension UI is currently in Chinese.
 
 **Maintenance** — We plan to maintain QuotaRail until ECPA or CPA offers an equally convenient way to check quota. We will announce any change in maintenance plans here.
 

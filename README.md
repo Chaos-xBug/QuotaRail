@@ -2,7 +2,7 @@
 
 **简体中文** · [English](https://github.com/Chaos-xBug/QuotaRail/blob/main/README.en.md)
 
-在 VS Code 状态栏查看 [EasyCLIProxyAPI（ECPA）](https://github.com/router-for-me/EasyCLIProxyAPI) 管理的订阅账号还剩多少额度。无需打开 ECPA 主窗口。适用于本机运行的 ECPA，基于 [CLIProxyAPI（CPA）](https://github.com/router-for-me/CLIProxyAPI) 管理接口。独立社区项目，采用 [MIT 许可](https://github.com/Chaos-xBug/QuotaRail/blob/main/LICENSE)。
+在 VS Code 状态栏查看 [EasyCLIProxyAPI（ECPA）](https://github.com/router-for-me/EasyCLIProxyAPI) 管理的订阅账号还剩多少额度。无需打开 ECPA 主窗口。适用于本机运行的 ECPA，基于 [CLIProxyAPI（CPA）](https://github.com/router-for-me/CLIProxyAPI) 管理接口。独立社区项目，采用 [Apache License 2.0](https://github.com/Chaos-xBug/QuotaRail/blob/main/LICENSE)。
 
 **维护计划**　我们会持续维护 QuotaRail，直到 ECPA 或 CPA 提供同样便捷的额度查看方式。届时会在仓库说明后续维护安排。
 

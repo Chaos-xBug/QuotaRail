@@ -18,22 +18,23 @@ $v = $p.version
 $file = Join-Path $PWD "quotarail-$v.vsix"
 $zip = New-Object IO.Compression.ZipArchive([IO.File]::Create($file),[IO.Compression.ZipArchiveMode]::Create)
 try {
-  foreach ($name in 'package.json','LICENSE','README.md','README.en.md','dist/core.js','dist/extension.js') {
+  foreach ($name in 'package.json','LICENSE','README.md','README.en.md','dist/core.js','dist/extension.js',$p.icon) {
     [IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip,(Join-Path $PWD $name),"extension/$name") | Out-Null
   }
   function Write-ZipText($name,$value) {
     $writer = New-Object IO.StreamWriter($zip.CreateEntry($name).Open())
     try {$writer.Write($value)} finally {$writer.Dispose()}
   }
-  Write-ZipText '[Content_Types].xml' '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="json" ContentType="application/json"/><Default Extension="js" ContentType="application/javascript"/><Default Extension="md" ContentType="text/markdown"/><Default Extension="vsixmanifest" ContentType="text/xml"/><Override PartName="/extension/LICENSE" ContentType="text/plain"/></Types>'
+  Write-ZipText '[Content_Types].xml' '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="png" ContentType="image/png"/><Default Extension="json" ContentType="application/json"/><Default Extension="js" ContentType="application/javascript"/><Default Extension="md" ContentType="text/markdown"/><Default Extension="vsixmanifest" ContentType="text/xml"/><Override PartName="/extension/LICENSE" ContentType="text/plain"/></Types>'
   Write-ZipText 'extension.vsixmanifest' @"
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011">
 <Metadata><Identity Language="en-US" Id="$($p.name)" Version="$v" Publisher="$($p.publisher)"/>
 <DisplayName>QuotaRail</DisplayName><Description>$([Security.SecurityElement]::Escape($p.description))</Description>
-<Tags>$($p.keywords -join ',')</Tags><Categories>Other</Categories><License>extension/LICENSE</License>
+<GalleryFlags>Public</GalleryFlags><Tags>$($p.keywords -join ',')</Tags><Categories>Other</Categories><License>extension/LICENSE</License><Icon>extension/$($p.icon)</Icon>
 <Properties><Property Id="Microsoft.VisualStudio.Code.Engine" Value="$($p.engines.vscode)"/><Property Id="Microsoft.VisualStudio.Code.ExtensionKind" Value="ui"/></Properties></Metadata>
 <Installation><InstallationTarget Id="Microsoft.VisualStudio.Code"/></Installation><Dependencies/>
 <Assets><Asset Type="Microsoft.VisualStudio.Code.Manifest" Path="extension/package.json" Addressable="true"/>
+<Asset Type="Microsoft.VisualStudio.Services.Icons.Default" Path="extension/$($p.icon)" Addressable="true"/>
 <Asset Type="Microsoft.VisualStudio.Services.Content.Details" Path="extension/README.md" Addressable="true"/>
 <Asset Type="Microsoft.VisualStudio.Services.Content.License" Path="extension/LICENSE" Addressable="true"/></Assets></PackageManifest>
 "@

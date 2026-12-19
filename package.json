@@ -8,7 +8,8 @@
   "categories": ["Other"],
   "keywords": ["ECPA","CPA","EasyCLIProxyAPI","CLIProxyAPI","quota","Codex","status bar"],
   "publisher": "icvuln",
-  "version": "0.1.7",
+  "version": "0.1.8",
+  "icon": "assets/icon.png",
   "license": "Apache-2.0",
   "engines": {
     "vscode": "^1.100.0"

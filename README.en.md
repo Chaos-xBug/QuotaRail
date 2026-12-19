@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/Chaos-xBug/QuotaRail/main/assets/icon.png" width="112" height="112" alt="QuotaRail"></p>
+
 # QuotaRail
 
 [简体中文](https://github.com/Chaos-xBug/QuotaRail/blob/main/README.md) · **English**

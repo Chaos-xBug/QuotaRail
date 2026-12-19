@@ -27,9 +27,11 @@
 ## 安装与配置
 
 1. 准备 VS Code 1.100 或更高版本和本机 ECPA。已在 Windows 11、VS Code 1.151.1 上使用。无需单独安装 Node.js。
-2. 从 [GitHub Releases](https://github.com/Chaos-xBug/QuotaRail/releases/latest) 下载 `.vsix`。在 VS Code 扩展视图的「…」菜单中选择「从 VSIX 安装」。升级后可按 `Ctrl+Shift+P` 执行 `Developer: Reload Window`。
+2. 在 VS Code 按 `Ctrl+Shift+X`，搜索 `@id:icvuln.quotarail`，确认发布者为 `icvuln`，点击「安装」。也可以直接打开 [QuotaRail 商店页面](https://marketplace.visualstudio.com/items?itemName=icvuln.quotarail) 点击 **Install**。
 3. 在 ECPA 搜索 **内核管理密钥** 并复制。首页「连接到 CPA」里的「访问密钥」用于模型调用，无法通过管理接口认证。
 4. 点击右下角「内核管理密钥未配置」，或执行 `QuotaRail: 设置或更新内核管理密钥`，在密码框粘贴。请勿把密钥写进设置或发到 Issue。
+
+**其他安装方式**　命令行可运行 `code --install-extension icvuln.quotarail`。如需离线安装，请从 [GitHub Releases](https://github.com/Chaos-xBug/QuotaRail/releases/latest) 下载 `.vsix` 文件，在扩展视图的「…」菜单中选择「从 VSIX 安装」。
 
 点击状态栏可立即刷新、查看全部账号明细、显示或隐藏 ECPA 备注、选择账号、设置数量、管理密钥和打开设置。也可在命令面板搜索 `QuotaRail`。清除密钥请使用「清除内核管理密钥」。
 

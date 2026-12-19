@@ -27,9 +27,11 @@ Hover for all included accounts. These sample reset times use the local time zon
 ## Install and connect
 
 1. Start local ECPA and VS Code 1.100 or newer. Tested on Windows 11 with VS Code 1.151.1. No separate Node.js installation is required.
-2. Download the VSIX from [GitHub Releases](https://github.com/Chaos-xBug/QuotaRail/releases/latest). Open Extensions → … → Install from VSIX. After an upgrade, run `Developer: Reload Window` from the Command Palette.
+2. Press `Ctrl+Shift+X` in VS Code, search for `@id:icvuln.quotarail`, check that the publisher is `icvuln`, and select **Install**. You can also install from the [QuotaRail Marketplace page](https://marketplace.visualstudio.com/items?itemName=icvuln.quotarail).
 3. In ECPA, find and copy the **Core Management Key** (内核管理密钥). The access key on the home page is for model calls and will fail management authentication.
 4. Run `QuotaRail: 设置或更新内核管理密钥` and paste the key into the password prompt. Keep it out of settings and issue reports.
+
+**Other installation options**　Run `code --install-extension icvuln.quotarail` in a terminal. For offline installation, download the `.vsix` file from [GitHub Releases](https://github.com/Chaos-xBug/QuotaRail/releases/latest), then choose **Extensions → … → Install from VSIX**.
 
 Click the status bar to refresh, inspect accounts, toggle ECPA notes, select accounts, change the count, manage the key or open settings. Search for `QuotaRail` in the Command Palette. Use 清除内核管理密钥 to remove the key.
 
